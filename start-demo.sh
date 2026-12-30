@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 
 package=FIH_Demo_29.3.27-deepseek.1_Codespaces
 archive="$package.zip"
-expected_sha256=74724d7ac64d8d4d263693663b1fc0bad41cde9ef1927624a7e8baf822860bf1
+expected_sha256=8a9d0641c99bfd23634fe8a86da465098e1a79ccacb6992c57fd279a59b16bca
 printf '%s  %s\n' "$expected_sha256" "$archive" | sha256sum --check --status
 
 if ! command -v python3 >/dev/null 2>&1; then
