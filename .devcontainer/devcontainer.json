@@ -1,0 +1,22 @@
+{
+  "name": "FIH Demo 29.3.27-deepseek.1",
+  "image": "mcr.microsoft.com/devcontainers/base:noble",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [
+    8459
+  ],
+  "portsAttributes": {
+    "8459": {
+      "label": "FIH Demo DeepSeek",
+      "onAutoForward": "notify",
+      "protocol": "http"
+    }
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  },
+  "postStartCommand": "bash start-demo.sh",
+  "remoteUser": "vscode"
+}
